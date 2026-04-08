@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #050505, #000);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+ 
+/* Contenedor general */
+.wrapper {
+    width: 90%;
+    text-align: center;
+}
+ 
+/* Caja de la marquesina */
+.marquee-container {
+    overflow: hidden;
+    border-radius: 20px;
+    padding: 25px 0;
+    border: 2px solid #00f7ff;
+ 
+    box-shadow:
+        0 0 10px #00f7ff,
+        0 0 30px #00f7ff,
+        inset 0 0 15px #00f7ff;
+}
+ 
+/* Texto */
+.marquee {
+    display: inline-block;
+    white-space: nowrap;
+    font-size: 28px;
+    font-weight: bold;
+    color: #00f7ff;
+ 
+    text-shadow:
+        0 0 5px #00f7ff,
+        0 0 15px #00f7ff,
+        0 0 30px #00e1ff;
+ 
+    transform: translateX(100%);
+    will-change: transform;
+}
+ 
+/* Animación fluida */
+@keyframes scroll {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+ 
+/* Botones */
+.controls {
+    margin-top: 25px;
+}
+ 
+button {
+    background: transparent;
+    border: 2px solid #00f7ff;
+    color: #00f7ff;
+    padding: 12px 22px;
+    margin: 5px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+ 
+button:hover {
+    background: #00f7ff;
+    color: #000;
+    box-shadow: 0 0 15px #00f7ff;
+}
